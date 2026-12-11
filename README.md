@@ -1,6 +1,6 @@
 # A-Frame 3D-Szene
 
-Eine interaktive WebVR-/3D-Szene auf Basis des [A-Frame Frameworks](https://aframe.io/) (Version 1.6.0). Die Szene stellt eine Außenumgebung mit verschiedenen 3D-Modellen, Texturen sowie dynamischer Beleuchtung und Schattenwurf dar.
+Eine interaktive WebVR-/3D-Szene auf Basis des [A-Frame Frameworks](https://aframe.io/) (Version 1.6.0). Die Szene stellt eine Außenumgebung mit verschiedenen 3D-Modellen, Texturen, dynamischer Beleuchtung und Schattenwurf dar.
 
 ## Features & Szenenaufbau
 
